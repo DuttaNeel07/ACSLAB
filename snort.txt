@@ -1,0 +1,10 @@
+snort -v
+snort --help
+ip addr
+ip -br addr
+sudo snort -T -c etc/snort/snort.lua
+sudo snort -c /etc/snort/snort.lua -i eth0
+ping -c 8.8.8.8
+ip route
+ip linkshow
+sudo snort -c

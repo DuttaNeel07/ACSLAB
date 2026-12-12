@@ -1,0 +1,9 @@
+sudo apt install john
+mkdir xyz
+ls -l
+echo "hi" > xyz/p1.txt
+sudo apt install zip
+zip -er xyz.zip xyz
+zip2john xyz.zip > hash.txt
+cat hash.txt
+john hash.txt

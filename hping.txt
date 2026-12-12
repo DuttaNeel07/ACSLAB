@@ -1,0 +1,9 @@
+hping3 -h
+hping3 -v
+sudo apt update
+sudo hping3 --fast www.facebook.com
+sudo hping -c 2 www.facebook.com
+sudo hping3 --scan 20-100 -c 3 www.facebook.com
+sudo hping3 -s -p 80 www.facebook.com
+sudo hping3 -1 --flood www.google.com
+sudo hping3 -d 10 -destport 80 www.facebook.com

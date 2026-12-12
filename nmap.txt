@@ -1,0 +1,9 @@
+nmap --version
+nmap 127.0.0.1
+nmap -sV 127.0.0.1
+nmap -p 80 443 127.0.0.1
+nmap -F 127.0.0.1
+nmap -O 127.0.0.1
+nmap -sN www.google.com
+sudo nmap -O 127.0.0.1
+ 
